@@ -1,0 +1,195 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#100d09">
+  <title>Mustafa♡Zeinab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Aref+Ruqaa&family=Amiri:wght@400;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="ambient"></div>
+  <div class="grain"></div>
+  <canvas class="snow-layer" id="snowLayer" aria-hidden="true"></canvas>
+
+  <!-- PASSWORD SCREEN -->
+  <section class="lock-screen" id="lockScreen">
+    <canvas id="scene" aria-hidden="true"></canvas>
+    <div class="lock-card">
+      <svg class="snowman" viewBox="0 0 120 112" aria-hidden="true">
+<defs><radialGradient id="s" cx=".38" cy=".3" r=".8"><stop offset="0" stop-color="#fff"/><stop offset=".7" stop-color="#eef2f8"/><stop offset="1" stop-color="#aebbd0"/></radialGradient></defs>
+<circle cx="60" cy="88" r="31" fill="url(#s)"/><circle cx="60" cy="43" r="27" fill="url(#s)"/>
+<path d="M37 26Q60-14 83 26Z" fill="#9d3f46"/><rect x="34" y="22" width="52" height="9" rx="4.5" fill="#fff"/><circle cx="60" cy="7" r="7" fill="#fff"/>
+<g class="eyes" fill="#241a14"><circle cx="50" cy="41" r="3.6"/><circle cx="70" cy="41" r="3.6"/></g>
+<path d="M60 46L82 52L60 54Z" fill="#e8873a"/><path d="M52 58q8 6 16 0" stroke="#241a14" stroke-width="2" fill="none" stroke-linecap="round"/>
+<g fill="#eaa0a0" opacity=".6"><circle cx="43" cy="51" r="4.5"/><circle cx="76" cy="58" r="4.5"/></g>
+<path d="M37 65q23 12 46 0v9q-23 12-46 0Z" fill="#9d3f46"/><path d="M72 72l9 24-11 2-6-23Z" fill="#873540"/></svg>
+      <h1 class="hi">Hi Mustafa</h1>
+      <div class="lock-icon">♡</div>
+      <div class="password-wrap">
+        <svg class="cap" viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><mask id="wipe" maskUnits="userSpaceOnUse" x="-10" y="-10" width="320" height="50"><rect x="-10" y="-10" width="320" height="50" fill="#fff"/></mask><path mask="url(#wipe)" d="M2 17C0 8 14 5 28 8C42 0 66 2 80 7C100 1 122 0 140 6C160 1 184 3 198 8C218 0 246 1 260 7C278 3 300 7 298 17C295 22 286 19 280 16C272 14 270 26 263 25C256 24 258 15 246 14C225 12 214 19 196 15C180 12 172 14 160 15C150 16 150 29 143 28C136 27 139 16 126 14C105 12 90 19 70 15C56 13 52 23 45 22C38 21 40 14 28 14C18 14 6 24 2 17Z"/></svg>
+        <div class="dots" id="dots" aria-hidden="true"></div>
+        <input type="password" id="passwordInput" placeholder="Password" aria-label="Password" autocomplete="off">
+        <button type="button" id="togglePassword" aria-label="Show password">◉</button>
+      </div>
+
+      <p class="error-message" id="passwordError"></p>
+
+      <button class="gold-button" id="unlockButton">
+        <span>Open your surprise ♡</span>
+      </button>
+
+      
+    </div>
+  </section>
+
+  <div class="show hidden" id="show"><canvas id="fireworks"></canvas></div>
+
+  <!-- MAIN EXPERIENCE -->
+  <main class="main-content hidden" id="mainContent">
+
+    <nav class="navbar">
+      <a href="#" class="brand">G<span>✦</span>M</a>
+      <div class="nav-center">A NIGHT TO REMEMBER</div>
+      <button class="music-button" id="musicButton">
+        <span class="music-bars"><i></i><i></i><i></i><i></i></span>
+        <span id="musicLabel">PLAY MUSIC</span>
+      </button>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-background"></div>
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <span class="hero-overline">✦ &nbsp; DECEMBER 31 · A MAGICAL NIGHT &nbsp; ✦</span>
+
+        <h1 class="hero-title">
+          A New Year<br>
+          <em>With You</em>
+        </h1>
+
+        <p class="hero-subtitle">
+          Another chapter, another beautiful beginning.
+        </p>
+
+        <div class="hero-divider">
+          <span></span> ✦ <span></span>
+        </div>
+
+        <p class="hero-small">LET THE MAGIC BEGIN</p>
+
+        <a href="#letter" class="scroll-button">
+          DISCOVER YOUR SURPRISE
+          <span>↓</span>
+        </a>
+      </div>
+
+      <div class="hero-bottom">
+        <span>01 / 04</span>
+        <span>THE GOLDEN MIDNIGHT EXPERIENCE</span>
+        <span>2027</span>
+      </div>
+    </section>
+
+    <!-- COUNTDOWN -->
+    <section class="countdown-section">
+      <div class="section-heading">
+        <span class="eyebrow">THE MOMENT IS GETTING CLOSER</span>
+        <h2>Until Our <em>New Beginning</em></h2>
+        <p>Counting every second until a beautiful new year.</p>
+      </div>
+
+      <div class="countdown" id="countdown">
+        <div class="time-box">
+          <strong id="days">00</strong>
+          <span>DAYS</span>
+        </div>
+        <div class="time-separator">:</div>
+        <div class="time-box">
+          <strong id="hours">00</strong>
+          <span>HOURS</span>
+        </div>
+        <div class="time-separator">:</div>
+        <div class="time-box">
+          <strong id="minutes">00</strong>
+          <span>MINUTES</span>
+        </div>
+        <div class="time-separator">:</div>
+        <div class="time-box">
+          <strong id="seconds">00</strong>
+          <span>SECONDS</span>
+        </div>
+      </div>
+
+      <div class="countdown-bottom">✦ &nbsp; EVERY SECOND IS A GIFT &nbsp; ✦</div>
+    </section>
+
+    <!-- LETTER -->
+    <section class="letter-section" id="letter">
+      <div class="letter-image">
+        <div class="letter-image-frame"></div>
+        <span class="image-caption">A MEMORY TO KEEP FOREVER</span>
+      </div>
+
+      <div class="letter-content">
+        <span class="eyebrow">A LETTER FROM MY HEART</span>
+        <h2>Dear <em>My Favorite Person,</em></h2>
+
+        <div class="letter-line"></div>
+
+        <div class="message-text" id="messageText"></div>
+
+        </div>
+    </section>
+
+    <!-- MEMORIES -->
+    <section class="memories-section" id="memories">
+      <div class="section-heading">
+        <span class="eyebrow">LITTLE PIECES OF FOREVER</span>
+        <h2>Our Golden <em>Memories</em></h2>
+        <p>Every picture holds a story worth remembering.</p>
+      </div>
+
+      <div class="book-stage"><div class="book" id="gallery"></div></div>
+
+      
+    </section>
+
+    <!-- FINAL -->
+    <section class="final-section">
+      <div class="final-background"></div>
+      <div class="final-overlay"></div>
+
+      <div class="final-content">
+        <span class="eyebrow">AS THE CLOCK STRIKES TWELVE</span>
+        <h2>My Favorite<br><em>New Beginning</em></h2>
+        <div class="final-star">✦</div>
+        <p>
+          Here's to more memories, more laughter,<br>
+          and a thousand reasons to smile.
+        </p>
+        <div class="final-year">2027</div>
+        <button class="gold-button wish" id="wish">اتمني امنية</button>
+      </div>
+
+      <footer>
+        <span>MADE WITH LOVE</span>
+        <span>✦</span>
+        <span>GOLDEN MIDNIGHT · 2027</span>
+      </footer>
+    </section>
+
+  </main>
+
+  <audio id="backgroundMusic" loop preload="auto"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
